@@ -1,0 +1,12 @@
+{
+	"id": "song_select_stuff",
+	"name": "Song Select Stuff",
+	"version": "1.0.0",
+	"author": "Pentatrate",
+	"description": "Miscellanious Song Select features that influence variants, loop points, game speed, and sorting.",
+	"config": {},
+	"depends": {
+		"utilitools": ">=1.3.28"
+	},
+	"conflicts": {}
+}

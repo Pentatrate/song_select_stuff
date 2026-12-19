@@ -1,0 +1,25 @@
+[manifest]
+dump_lua = true
+priority = 0
+version = "1.0.0"
+
+# Permanent Menus ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== =====
+[[patches]]
+[patches.pattern]
+match_indent = true
+pattern = '''currentSorting = 1'''
+payload = '''currentSorting = mods.song_select_stuff.config.persistentSorting and mods.song_select_stuff.config.savedSorting or 1'''
+position = "at"
+target = "states/SongSelect.lua"
+times = 1
+
+[[patches]]
+[patches.pattern]
+match_indent = true
+pattern = '''currentSorting = i'''
+payload = '''
+mods.song_select_stuff.config.savedSorting = i
+if mods.song_select_stuff.config.persistentSorting then utilitools.config.save(mods.song_select_stuff) end'''
+position = "after"
+target = "obj/SortingButton.lua"
+times = 1
