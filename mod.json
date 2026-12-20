@@ -1,7 +1,7 @@
 {
 	"id": "song_select_stuff",
 	"name": "Song Select Stuff",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"author": "Pentatrate",
 	"description": "Miscellanious Song Select features that influence variants, loop points, game speed, and sorting.",
 	"config": {},
